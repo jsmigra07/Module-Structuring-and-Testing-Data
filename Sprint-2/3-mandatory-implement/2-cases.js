@@ -13,4 +13,19 @@
 
 // You will need to come up with an appropriate name for the function
 // Use the MDN string documentation to help you find a solution
-// This might help https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toUpperCase
+// // This might help https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toUpperCase
+
+
+const UPPER_SNAKE_CASE  = string => {
+    // string = string.toUpperCase().split(' ').join('_');
+    string = string.toUpperCase().replaceAll(' ', '_');
+
+    return string;
+}
+
+console.log(UPPER_SNAKE_CASE ("hello there"));
+
+// https://stackoverflow.com/questions/52963900/convert-different-strings-to-snake-case-in-javascript
+// // 1. toUpperCase(): Converts every letter to uppercase → "HELLO WORLD"
+// 2. .split(' '): Breaks the string apart at every space into an array → ["HELLO", "WORLD"]
+// 3. .join('_'): Glues the array items back together with underscores → "HELLO_WORLD"
